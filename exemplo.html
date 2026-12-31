@@ -113,6 +113,10 @@ legend small{font-weight:400;color:var(--tx2)}
 .tot div{display:flex;justify-content:space-between;padding:3px 0;color:var(--tx2)}
 .tot div.t{color:var(--tx);font-weight:700;font-size:1.1rem;padding-top:8px}
 #pErro{color:var(--erro);font-weight:600;margin-top:14px;min-height:1.4em}
+#mapa iframe{display:block;width:100%;height:220px;border:1px solid var(--linha);border-radius:12px;margin-top:8px}
+#mapa a{color:inherit}
+.mp-t{font-size:.92rem;margin-top:14px}
+.mp-r{font-size:.82rem;color:var(--tx2);margin-top:6px}
 [hidden]{display:none!important}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
 </style>
@@ -124,7 +128,7 @@ legend small{font-weight:400;color:var(--tx2)}
 <dialog id="dItem" aria-labelledby="tItem"></dialog>
 <dialog id="dPed" aria-labelledby="tPed"></dialog>
 <dialog id="dOk" aria-labelledby="tOk"></dialog>
-<script id="dados" type="application/json">{"v":1,"nome":"Brasa & Pão","slogan":"Hambúrguer artesanal feito na brasa","whatsapp":"","demo":true,"endereco":"Rua das Acácias, 120 — Centro","cor":"#b45309","logo":"","tempo":"40–60 min","horarios":["18:00-23:00","","18:00-23:00","18:00-23:00","18:00-23:00","18:00-00:30","18:00-00:30"],"aceitarFechado":true,"entrega":true,"retirada":true,"taxaFixa":6,"bairros":[{"nome":"Centro","taxa":4},{"nome":"Jardim América","taxa":6},{"nome":"Vila Nova","taxa":8}],"minimo":25,"pagamentos":{"pix":true,"dinheiro":true,"cartao":true},"pixChave":"pedidos@exemplo.com.br","pixNome":"Brasa & Pão","categorias":[{"nome":"Hambúrgueres","itens":[{"nome":"Clássico da Casa","desc":"Pão brioche, blend bovino 150 g, queijo prato, alface, tomate e molho da casa.","preco":24,"foto":"","variacoes":[{"nome":"Simples","preco":24},{"nome":"Duplo","preco":32}],"adicionais":[{"nome":"Bacon","preco":4},{"nome":"Ovo","preco":3},{"nome":"Cheddar extra","preco":4}],"esgotado":false},{"nome":"Cheddar Bacon","desc":"Blend 150 g, cheddar cremoso, bacon crocante e cebola caramelizada.","preco":29,"foto":"","variacoes":[],"adicionais":[{"nome":"Bacon","preco":4},{"nome":"Ovo","preco":3}],"esgotado":false},{"nome":"Frango Crocante","desc":"Filé de frango empanado, maionese de ervas, alface e picles.","preco":26,"foto":"","variacoes":[],"adicionais":[],"esgotado":false},{"nome":"Veggie","desc":"Hambúrguer de grão-de-bico, queijo coalho, rúcula e tomate seco.","preco":27,"foto":"","variacoes":[],"adicionais":[],"esgotado":false}]},{"nome":"Porções","itens":[{"nome":"Batata frita","desc":"Sequinha, com sal e páprica.","preco":14,"foto":"","variacoes":[{"nome":"Pequena","preco":14},{"nome":"Grande","preco":22}],"adicionais":[{"nome":"Cheddar e bacon","preco":7}],"esgotado":false},{"nome":"Anéis de cebola","desc":"Porção com 12 unidades e molho barbecue.","preco":18,"foto":"","variacoes":[],"adicionais":[],"esgotado":false}]},{"nome":"Bebidas","itens":[{"nome":"Refrigerante lata","desc":"350 ml.","preco":6,"foto":"","variacoes":[{"nome":"Cola","preco":6},{"nome":"Guaraná","preco":6},{"nome":"Laranja","preco":6}],"adicionais":[],"esgotado":false},{"nome":"Suco natural","desc":"Copo de 400 ml.","preco":9,"foto":"","variacoes":[{"nome":"Laranja","preco":9},{"nome":"Limão","preco":9},{"nome":"Maracujá","preco":10}],"adicionais":[],"esgotado":false},{"nome":"Água mineral","desc":"500 ml, com ou sem gás.","preco":4,"foto":"","variacoes":[],"adicionais":[],"esgotado":false}]},{"nome":"Sobremesas","itens":[{"nome":"Brownie com calda","desc":"Brownie de chocolate meio amargo com calda quente.","preco":12,"foto":"","variacoes":[],"adicionais":[{"nome":"Bola de sorvete","preco":5}],"esgotado":false},{"nome":"Milk-shake","desc":"Chocolate, morango ou baunilha, 400 ml.","preco":16,"foto":"","variacoes":[],"adicionais":[],"esgotado":true}]}],"assinatura":{"nome":"","whatsapp":"(81) 99750-6704"}}</script>
+<script id="dados" type="application/json">{"v":1,"nome":"Brasa & Pão","slogan":"Hambúrguer artesanal feito na brasa","whatsapp":"","demo":true,"endereco":"Rua do Exemplo, 120 — Boa Viagem","cidade":"Recife, PE","mapa":true,"cor":"#b45309","logo":"","tempo":"40–60 min","horarios":["18:00-23:00","","18:00-23:00","18:00-23:00","18:00-23:00","18:00-00:30","18:00-00:30"],"aceitarFechado":true,"entrega":true,"retirada":true,"taxaFixa":6,"bairros":[{"nome":"Boa Viagem","taxa":4},{"nome":"Pina","taxa":6},{"nome":"Imbiribeira","taxa":8}],"minimo":25,"pagamentos":{"pix":true,"dinheiro":true,"cartao":true},"pixChave":"pedidos@exemplo.com.br","pixNome":"Brasa & Pão","categorias":[{"nome":"Hambúrgueres","itens":[{"nome":"Clássico da Casa","desc":"Pão brioche, blend bovino 150 g, queijo prato, alface, tomate e molho da casa.","preco":24,"foto":"","variacoes":[{"nome":"Simples","preco":24},{"nome":"Duplo","preco":32}],"adicionais":[{"nome":"Bacon","preco":4},{"nome":"Ovo","preco":3},{"nome":"Cheddar extra","preco":4}],"esgotado":false},{"nome":"Cheddar Bacon","desc":"Blend 150 g, cheddar cremoso, bacon crocante e cebola caramelizada.","preco":29,"foto":"","variacoes":[],"adicionais":[{"nome":"Bacon","preco":4},{"nome":"Ovo","preco":3}],"esgotado":false},{"nome":"Frango Crocante","desc":"Filé de frango empanado, maionese de ervas, alface e picles.","preco":26,"foto":"","variacoes":[],"adicionais":[],"esgotado":false},{"nome":"Veggie","desc":"Hambúrguer de grão-de-bico, queijo coalho, rúcula e tomate seco.","preco":27,"foto":"","variacoes":[],"adicionais":[],"esgotado":false}]},{"nome":"Porções","itens":[{"nome":"Batata frita","desc":"Sequinha, com sal e páprica.","preco":14,"foto":"","variacoes":[{"nome":"Pequena","preco":14},{"nome":"Grande","preco":22}],"adicionais":[{"nome":"Cheddar e bacon","preco":7}],"esgotado":false},{"nome":"Anéis de cebola","desc":"Porção com 12 unidades e molho barbecue.","preco":18,"foto":"","variacoes":[],"adicionais":[],"esgotado":false}]},{"nome":"Bebidas","itens":[{"nome":"Refrigerante lata","desc":"350 ml.","preco":6,"foto":"","variacoes":[{"nome":"Cola","preco":6},{"nome":"Guaraná","preco":6},{"nome":"Laranja","preco":6}],"adicionais":[],"esgotado":false},{"nome":"Suco natural","desc":"Copo de 400 ml.","preco":9,"foto":"","variacoes":[{"nome":"Laranja","preco":9},{"nome":"Limão","preco":9},{"nome":"Maracujá","preco":10}],"adicionais":[],"esgotado":false},{"nome":"Água mineral","desc":"500 ml, com ou sem gás.","preco":4,"foto":"","variacoes":[],"adicionais":[],"esgotado":false}]},{"nome":"Sobremesas","itens":[{"nome":"Brownie com calda","desc":"Brownie de chocolate meio amargo com calda quente.","preco":12,"foto":"","variacoes":[],"adicionais":[{"nome":"Bola de sorvete","preco":5}],"esgotado":false},{"nome":"Milk-shake","desc":"Chocolate, morango ou baunilha, 400 ml.","preco":16,"foto":"","variacoes":[],"adicionais":[],"esgotado":true}]}],"assinatura":{"nome":"","whatsapp":"(81) 99750-6704"}}</script>
 <script>
 (function(){
 'use strict';
@@ -184,10 +188,11 @@ function proxima(ag){
 }
 
 /* preços */
+function pv(it,v){var p=Number(v.preco)||0;return p>0?p:Number(it.preco)||0;}
 function precoDe(it){
   var vs=it.variacoes||[];
   if(!vs.length)return{v:Number(it.preco)||0,de:false};
-  var ps=vs.map(function(x){return Number(x.preco)||0;}),mn=Math.min.apply(null,ps),mx=Math.max.apply(null,ps);
+  var ps=vs.map(function(x){return pv(it,x);}),mn=Math.min.apply(null,ps),mx=Math.max.apply(null,ps);
   return{v:mn,de:mx>mn};
 }
 function subtotal(){return carrinho.reduce(function(s,l){return s+l.unit*l.qtd;},0);}
@@ -230,7 +235,7 @@ function render(){
   if(temHorario()){
     h+='<h2>Horário de atendimento</h2><dl>';
     for(var d=0;d<7;d++){
-      var fx=faixas(D.horarios[d]).map(function(f){return hhmm(f[0])+' às '+hhmm(f[1]);}).join(' e ');
+      var fx=faixas(D.horarios[d]).sort(function(a,b){return a[0]-b[0];}).map(function(f){return hhmm(f[0])+' às '+hhmm(f[1]);}).join(' e ');
       h+='<div><dt'+(d===ag.getDay()?' class="hj"':'')+'>'+DIAS[d]+'</dt><dd>'+(fx||'Fechado')+'</dd></div>';
     }
     h+='</dl>';
@@ -258,7 +263,7 @@ function fechar(dg){if(dg.close)dg.close();else dg.removeAttribute('open');}
 
 /* item */
 function unitSel(){
-  var it=D.categorias[sel.ci].itens[sel.ii],u=sel.v>=0?Number(it.variacoes[sel.v].preco)||0:Number(it.preco)||0;
+  var it=D.categorias[sel.ci].itens[sel.ii],u=sel.v>=0?pv(it,it.variacoes[sel.v]):Number(it.preco)||0;
   (it.adicionais||[]).forEach(function(a,n){if(sel.adds[n])u+=Number(a.preco)||0;});
   return u;
 }
@@ -271,12 +276,12 @@ function abrirItem(ci,ii){
   if(it.desc)h+='<p class="desc">'+esc(it.desc)+'</p>';
   if(vs.length){
     h+='<fieldset><legend>Escolha uma opção</legend>';
-    vs.forEach(function(v,n){h+='<label class="op"><input type="radio" name="v" value="'+n+'"'+(n===0?' checked':'')+'><span>'+esc(v.nome)+'</span><b>'+brl(v.preco)+'</b></label>';});
+    vs.forEach(function(v,n){h+='<label class="op"><input type="radio" name="v" value="'+n+'"'+(n===0?' checked':'')+'><span>'+esc(v.nome)+'</span><b>'+brl(pv(it,v))+'</b></label>';});
     h+='</fieldset>';
   }
   if(ads.length){
     h+='<fieldset><legend>Adicionais <small>(opcional)</small></legend>';
-    ads.forEach(function(a,n){h+='<label class="op"><input type="checkbox" name="a" value="'+n+'"><span>'+esc(a.nome)+'</span><b>+ '+brl(a.preco)+'</b></label>';});
+    ads.forEach(function(a,n){h+='<label class="op"><input type="checkbox" name="a" value="'+n+'"><span>'+esc(a.nome)+'</span><b>'+(Number(a.preco)?'+ '+brl(a.preco):'')+'</b></label>';});
     h+='</fieldset>';
   }
   h+='<label class="cmp"><span>Alguma observação?</span><textarea id="iObs" rows="2" maxlength="200" placeholder="Ex.: sem cebola, ponto da carne"></textarea></label></div>';
@@ -311,7 +316,7 @@ function abrirPedido(){
     D.bairros.forEach(function(b){h+='<option value="'+esc(b.nome)+'">'+esc(b.nome)+' — '+(Number(b.taxa)?brl(b.taxa):'entrega grátis')+'</option>';});
     h+='</select></label>';
   }else h+='<label class="cmp"><span>Bairro</span><input id="fBairro" maxlength="60"></label>';
-  h+='<label class="cmp"><span>Rua e número</span><input id="fEnd" autocomplete="street-address" maxlength="120"></label><label class="cmp"><span>Complemento ou ponto de referência</span><input id="fComp" maxlength="120" placeholder="Opcional"></label></div>';
+  h+='<label class="cmp"><span>Rua e número</span><input id="fEnd" autocomplete="street-address" maxlength="120"></label><label class="cmp"><span>Complemento ou ponto de referência</span><input id="fComp" maxlength="120" placeholder="Opcional"></label><div id="mapa" hidden></div></div>';
   h+='<div id="bRet" class="nota" hidden>Retire em: <b>'+esc(D.endereco||'endereço informado pelo WhatsApp')+'</b></div>';
   h+='<div class="cmp"><span>Forma de pagamento</span><div class="seg">'+(P.pix?'<label><input type="radio" name="pag" value="pix"><span>Pix</span></label>':'')+(P.dinheiro?'<label><input type="radio" name="pag" value="dinheiro"><span>Dinheiro</span></label>':'')+(P.cartao?'<label><input type="radio" name="pag" value="cartao"><span>Cartão</span></label>':'')+'</div></div>';
   h+='<div id="bPix" class="nota" hidden>'+(D.pixChave?'Chave Pix'+(D.pixNome?' ('+esc(D.pixNome)+')':'')+':<br><b>'+esc(D.pixChave)+'</b><br><button type="button" id="copiar">Copiar chave</button><br>':'')+'Envie o comprovante pelo WhatsApp depois de pagar.</div>';
@@ -325,7 +330,7 @@ function abrirPedido(){
   if(!P[cli.pag])cli.pag='';
   $('#fNome',dPed).value=cli.nome;$('#fBairro',dPed).value=cli.bairro;$('#fEnd',dPed).value=cli.end;$('#fComp',dPed).value=cli.comp;$('#fTroco',dPed).value=cli.troco;
   [['tipo',cli.tipo],['pag',cli.pag]].forEach(function(p){var r=$('input[name='+p[0]+'][value="'+p[1]+'"]',dPed);if(r)r.checked=true;});
-  pintarLinhas();pintarPedido();abrir(dPed);
+  pintarLinhas();pintarPedido();abrir(dPed);mapaUlt='';buscarMapa();
 }
 function pintarLinhas(){
   var h='';
@@ -371,6 +376,7 @@ function mensagem(){
   if(!aberto(new Date()))L.push('_Pedido feito fora do horário de atendimento_');
   L.push('','*Cliente:* '+cli.nome,'*Tipo:* '+(cli.tipo==='entrega'?'Entrega':'Retirada no local'));
   if(cli.tipo==='entrega')L.push('*Endereço:* '+cli.end+' — '+cli.bairro+(cli.comp?' ('+cli.comp+')':''));
+  if(cli.tipo==='entrega'&&D.mapa!==false&&D.cidade)L.push('Mapa: '+linkMapa());
   L.push('','*Itens*');
   carrinho.forEach(function(l){L.push(l.qtd+'x '+l.nome+' — '+brl(l.unit*l.qtd));if(l.det)L.push('   '+l.det);if(l.obs)L.push('   Obs.: '+l.obs);});
   L.push('','Subtotal: '+brl(sub));
@@ -393,6 +399,41 @@ function enviar(){
   fechar(dPed);
   dOk.innerHTML='<div class="dg-h"><h3 id="tOk">Quase lá</h3><button type="button" class="x" data-fechar aria-label="Fechar">×</button></div><div class="dg-c"><p>'+(D.demo&&!fone(D.whatsapp)?'Abrimos o WhatsApp com o pedido pronto. Como esta é uma demonstração, <b>escolha um contato seu</b> para ver como o pedido chega.':'Abrimos o WhatsApp com o seu pedido pronto. <b>Toque em enviar na conversa</b> para o pedido chegar até nós.')+'</p><p class="desc">Se o WhatsApp não abriu, volte ao pedido e tente de novo.</p></div><div class="dg-f"><button type="button" class="sec2" id="okVoltar">Voltar ao pedido</button><button type="button" class="pri" id="okNovo">Já enviei</button></div>';
   abrir(dOk);
+}
+/* mapa do endereço de entrega (OpenStreetMap) */
+var mapaCache={},mapaUlt='';
+function enderecoTexto(){return [cli.end,cli.bairro,D.cidade].filter(Boolean).join(', ');}
+function linkMapa(){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(enderecoTexto());}
+function pintarMapa(r){
+  var el=$('#mapa',dPed);if(!el)return;
+  if(r===undefined){el.hidden=true;el.innerHTML='';return;}
+  el.hidden=false;
+  var gl='<a href="'+linkMapa()+'" target="_blank" rel="noopener">Abrir no Google Maps</a>';
+  if(r==='buscando'){el.innerHTML='<p class="mp-t">Procurando o endereço no mapa…</p>';return;}
+  if(r==='erro'){el.innerHTML='<p class="mp-t">Não foi possível carregar o mapa agora. '+gl+'</p>';return;}
+  if(!r){el.innerHTML='<p class="mp-t"><b>Não achamos esse endereço no mapa.</b> Confira a rua, o número e o bairro. Se estiver certo, pode enviar o pedido assim mesmo. '+gl+'</p>';return;}
+  var dx=r.nivel===2?0.012:0.004,dy=dx*0.7;
+  var u='https://www.openstreetmap.org/export/embed.html?bbox='+(r.lon-dx)+'%2C'+(r.lat-dy)+'%2C'+(r.lon+dx)+'%2C'+(r.lat+dy)+'&layer=mapnik'+(r.nivel===2?'':'&marker='+r.lat+'%2C'+r.lon);
+  el.innerHTML='<p class="mp-t">'+(r.nivel===2?'<b>Não achamos a rua, só o bairro.</b> Confira se o endereço está certo:':'<b>Confira no mapa</b> se a entrega é mais ou menos aqui:')+'</p><iframe title="Mapa do endereço de entrega" src="'+u+'"></iframe><p class="mp-r">Localização aproximada: '+esc(r.nome)+'. '+gl+'</p>';
+}
+function geocodificar(qs,n){
+  if(n>=qs.length)return Promise.resolve(null);
+  return fetch('https://nominatim.openstreetmap.org/search?format=jsonv2&limit=1&countrycodes=br&accept-language=pt-BR&q='+encodeURIComponent(qs[n][0]+', Brasil'))
+    .then(function(x){if(!x.ok)throw 0;return x.json();})
+    .then(function(a){
+      if(a&&a[0])return{lat:+a[0].lat,lon:+a[0].lon,nome:String(a[0].display_name||'').split(', ').slice(0,3).join(', '),nivel:qs[n][1]};
+      return new Promise(function(ok){setTimeout(ok,1100);}).then(function(){return geocodificar(qs,n+1);});
+    });
+}
+function buscarMapa(){
+  if(D.mapa===false||!D.cidade||cli.tipo!=='entrega'||!cli.end||!cli.bairro){mapaUlt='';pintarMapa();return;}
+  var q=enderecoTexto();if(q===mapaUlt)return;mapaUlt=q;
+  if(q in mapaCache){pintarMapa(mapaCache[q]);return;}
+  pintarMapa('buscando');
+  var rua=cli.end.replace(/[,\s]*(n[º°o.]*\s*)?\d+[\w\s\/-]*$/i,'').trim(),qs=[[q,0]];
+  if(rua&&rua!==cli.end)qs.push([[rua,cli.bairro,D.cidade].join(', '),1]);
+  qs.push([[cli.bairro,D.cidade].join(', '),2]);
+  geocodificar(qs,0).then(function(r){mapaCache[q]=r;if(mapaUlt===q)pintarMapa(r);},function(){if(mapaUlt===q){mapaUlt='';pintarMapa('erro');}});
 }
 function copiar(txt,btn){
   function ok(){btn.textContent='Chave copiada';}
@@ -442,6 +483,7 @@ dPed.addEventListener('click',function(e){
   if(e.target.id==='enviar')enviar();
 });
 dPed.addEventListener('input',function(){lerForm();pintarPedido();$('#pErro',dPed).textContent='';});
+dPed.addEventListener('change',function(){lerForm();pintarPedido();buscarMapa();});
 dOk.addEventListener('click',function(e){
   if(e.target.id==='okVoltar'){fechar(dOk);abrirPedido();}
   if(e.target.id==='okNovo'){carrinho=[];pintarBarra();fechar(dOk);window.scrollTo(0,0);}
